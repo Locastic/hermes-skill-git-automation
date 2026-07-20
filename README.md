@@ -1,5 +1,7 @@
 # Hermes Skill Git Automation
 
+[![CI](https://github.com/Locastic/hermes-skill-git-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/Locastic/hermes-skill-git-automation/actions/workflows/ci.yml)
+
 Small, self-hosted utilities for treating a Hermes skill library as a reviewed Git repository.
 
 ## What is included
