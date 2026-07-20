@@ -1,0 +1,18 @@
+[Unit]
+Description=Locastic Hermes Skill Watcher - auto-commit meaningful skill mutations
+After=local-fs.target
+
+[Service]
+Type=simple
+User=@USER@
+Environment="HERMES_HOME=@HERMES_HOME@"
+ExecStart=/bin/bash "@SCRIPT_PATH@"
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths="@HERMES_HOME@"
+
+[Install]
+WantedBy=multi-user.target
